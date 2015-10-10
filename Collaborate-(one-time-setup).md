@@ -18,4 +18,4 @@ Open a command prompt
 
 Go to the CanZE project folder
 
-git.exe remote add fesch https://github.com/fesch/CanZE.git
+git.exe remote add upstream https://github.com/fesch/CanZE.git
