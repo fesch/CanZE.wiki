@@ -15,5 +15,7 @@ Choose Github
 Select the Fork of the project you just made
 
 Open a command prompt
+
 Go to the CanZE project folder
+
 git.exe remote add fesch https://github.com/fesch/CanZE.git
