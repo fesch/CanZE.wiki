@@ -1,5 +1,7 @@
 Pull the changes of others, so any merging problems with changes you are making would be clear. Do this by choosing VCS -> Git -> Pull and make sure you're pulling not from your own fork but from fesch/CanZE. You can pull as often as you like.
 
+(JM: I am pretty sure you should actually keep your own master branch clean and create a feature branch, but I haven't wrapped my head around that yet. Help is appreciated!)
+
 Make your changes!!
 
 Just before committing, do another pull from fesch/CanZE to detect and avoid colliding merges.
